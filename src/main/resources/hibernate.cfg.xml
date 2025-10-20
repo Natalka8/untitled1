@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <!-- Database connection settings -->
+        <property name="hibernate.connection.driver_class">com.p6spy.engine.spy.P6SpyDriver</property>
+        <property name="hibernate.connection.url">jdbc:p6spy:mysql://localhost:3306/hibernate_db</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">261508arnLAR!</property>
+
+        <!-- JDBC connection pool settings -->
+        <property name="hibernate.connection.pool_size">10</property>
+
+        <!-- SQL dialect -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- Echo all executed SQL to stdout -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Mention ALL annotated entity classes -->
+        <mapping class="com.example.entity.Actor"/>
+        <mapping class="com.example.entity.Address"/>
+        <mapping class="com.example.entity.Category"/>
+        <mapping class="com.example.entity.City"/>
+        <mapping class="com.example.entity.Country"/>
+        <mapping class="com.example.entity.Customer"/>
+        <mapping class="com.example.entity.Film"/>
+        <mapping class="com.example.entity.FilmText"/>
+        <mapping class="com.example.entity.Inventory"/>
+        <mapping class="com.example.entity.Language"/>
+        <mapping class="com.example.entity.Payment"/>
+        <mapping class="com.example.entity.Rental"/>
+        <mapping class="com.example.entity.Staff"/>
+        <mapping class="com.example.entity.Store"/>
+    </session-factory>
+</hibernate-configuration>
